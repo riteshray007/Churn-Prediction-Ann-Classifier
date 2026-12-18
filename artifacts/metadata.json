@@ -1,0 +1,26 @@
+{
+  "saved_at": "2026-12-17T18:54:46",
+  "seed": 42,
+  "threshold": 0.157536,
+  "required_columns": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "EstimatedSalary",
+    "HasCrCard",
+    "IsActiveMember",
+    "Gender",
+    "Geography"
+  ],
+  "test_metrics": {
+    "roc_auc": 0.8708,
+    "pr_auc": 0.7319,
+    "brier_score": 0.0976
+  },
+  "versions": {
+    "tensorflow": "2.22.0",
+    "scikit_learn": "1.9.1"
+  }
+}
